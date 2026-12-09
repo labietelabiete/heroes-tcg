@@ -26,6 +26,7 @@ export default function SetsPage() {
 
     React.useEffect(() => {
         // fetchSet()
+        //
         fetchSets()
     }, [])
 
